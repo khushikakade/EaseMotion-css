@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Underline Animations Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #fdfdfd;
+            color: #111;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            gap: 40px;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        nav a {
+            color: #3b82f6;
+            padding-bottom: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hover Underline Effects</h1>
+    
+    <nav>
+        <!-- Left to right grow -->
+        <a href="#" class="ease-hover-underline-grow">Home (Grow Left)</a>
+        
+        <!-- Center outwards grow -->
+        <a href="#" class="ease-hover-underline-center">About (Grow Center)</a>
+        
+        <!-- Center outwards grow -->
+        <a href="#" class="ease-hover-underline-center">Contact (Grow Center)</a>
+    </nav>
+</body>
+</html>
