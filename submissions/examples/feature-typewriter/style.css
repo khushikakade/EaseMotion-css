@@ -1,0 +1,29 @@
+/* ============================================================
+   Feature Submission: Typewriter Text Effect
+   
+   A classic typewriter animation effect that reveals text character 
+   by character, complete with a blinking cursor.
+   ============================================================ */
+
+.ease-typewriter {
+  overflow: hidden; /* Ensures the content is not revealed until the animation */
+  white-space: nowrap; /* Keeps the content on a single line */
+  border-right: 0.15em solid currentColor; /* The typewriter cursor */
+  margin: 0 auto;
+  letter-spacing: 0.1em;
+  animation: 
+    ease-kf-typing 3.5s steps(40, end),
+    ease-kf-blink-caret 0.75s step-end infinite;
+}
+
+/* The typing effect */
+@keyframes ease-kf-typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* The typewriter cursor effect */
+@keyframes ease-kf-blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: currentColor; }
+}
